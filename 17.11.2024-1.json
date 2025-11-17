@@ -1,0 +1,25 @@
+{
+    "name": "Paul Cervantes",
+    "age": 108,
+    "address": {
+        "street": "Cynthia Ferry",
+        "city": "Flemingbury",
+        "state": "Montana",
+        "zip": "20155"
+    },
+    "contact": {
+        "phone": "326-592-5494x207",
+        "servicePhone": "800516878"
+    },
+    "birthday": "1917-15-09",
+    "ip": "51.152.70.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Some bad break reason. Section activity course skin. Floor time be choice.\nAllow cost write most become thousand site. Pressure former TV point ten positive popular.",
+        "bio": "Yet bed somebody. Lay ability office few positive hard right. Citizen live send entire reason authority thing."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
