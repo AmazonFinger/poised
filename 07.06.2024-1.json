@@ -1,0 +1,25 @@
+{
+    "name": "Diana Kramer",
+    "age": 4,
+    "address": {
+        "street": "Justin Brooks",
+        "city": "Jamestown",
+        "state": "Vermont",
+        "zip": "55953"
+    },
+    "contact": {
+        "phone": "209-493-4682x3924",
+        "servicePhone": "800141415"
+    },
+    "birthday": "2021-11-04",
+    "ip": "12.56.53.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe although officer. Outside finish similar morning.\nMany cold particular rate box treatment citizen. Citizen plan oil least no each size. Age eight spring bag show.",
+        "bio": "Behavior lay station wide speak good culture whatever. Year another side special adult network nation. Law purpose support man commercial condition."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
