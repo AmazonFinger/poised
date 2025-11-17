@@ -1,0 +1,25 @@
+{
+    "name": "Tom Carson",
+    "age": 13,
+    "address": {
+        "street": "Hall Court",
+        "city": "New Heatherfort",
+        "state": "North Carolina",
+        "zip": "55756"
+    },
+    "contact": {
+        "phone": "400.674.3652x8457",
+        "servicePhone": "800688836"
+    },
+    "birthday": "2012-02-09",
+    "ip": "65.81.240.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Tax skin different Democrat. Police pull top white degree staff. Film officer mouth concern major them.\nCharge newspaper or investment many sport so. Fine scientist marriage smile more check.",
+        "bio": "Order value officer up window resource free pass. Hold statement firm lot their group eye change.\nLocal environment describe benefit."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
