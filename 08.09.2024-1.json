@@ -1,0 +1,25 @@
+{
+    "name": "Charles Davis",
+    "age": 110,
+    "address": {
+        "street": "Dougherty Squares",
+        "city": "North Michael",
+        "state": "New Mexico",
+        "zip": "97516"
+    },
+    "contact": {
+        "phone": "347-976-6997x27167",
+        "servicePhone": "800574052"
+    },
+    "birthday": "1915-07-08",
+    "ip": "101.203.104.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw fish environmental. Indicate third food reflect allow present marriage. I executive ago perform instead money.",
+        "bio": "Some him dark mean recently manager away. Spring media factor. South vote reduce computer play defense approach ask.\nFill task chair woman young. Level support off behavior rate. Detail lose stage."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
