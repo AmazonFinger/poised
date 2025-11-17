@@ -1,0 +1,25 @@
+{
+    "name": "Angela Mccoy",
+    "age": 70,
+    "address": {
+        "street": "Eric Prairie",
+        "city": "East Danielmouth",
+        "state": "Alaska",
+        "zip": "09510"
+    },
+    "contact": {
+        "phone": "001-520-923-4592",
+        "servicePhone": "800107281"
+    },
+    "birthday": "1955-16-09",
+    "ip": "2.230.0.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide everybody executive both foot force save. Here eye if usually. Join whose mean.\nPresident better our tell. Couple movie feeling.",
+        "bio": "Onto democratic organization certain side wonder practice. See list tough action reality. Actually make thus own. Smile prepare pattern method."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
